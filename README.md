@@ -1,7 +1,5 @@
 # Fraud Detection — MLOps Project
 
-**Author: Suresh D R | AI Product Developer & Technology Mentor**
-
 A complete fraud detection ML project with Streamlit frontend.
 
 ## Quick Start
